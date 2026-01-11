@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Водонагреватель электрический проточный - Обновленный дизайн</title>
+
+    <!-- Scripts (Analytics) -->
+    <script>
+        (function (m, e, t, r, i, k, a) { m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) }; m[i].l = 1 * new Date(); for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) return; } k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a); })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym'); ym(102514389, 'init', { webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true });
+    </script>
+
+    <!-- Modern Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #ff4014;
+            --secondary: #00ae5c;
+            --dark: #111;
+            --light: #fff;
+            --glass: rgba(255, 255, 255, 0.1);
+        }
+
+        /* === RESET & BASE === */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0d0d0d;
+            font-family: 'Inter', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* === FULL WIDTH SECTIONS === */
+        section {
+            width: 100%;
+            padding: 80px 5%;
+            position: relative;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Unbounded', sans-serif;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        /* === HERO SECTION === */
+        .hero {
+            height: 100vh;
+            min-height: 700px;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7)), url('images/modern_hero.png') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            z-index: 2;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .main-title {
+            font-size: clamp(3rem, 5vw, 5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #fff, #bbb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .sub-title {
+            font-size: 1.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+            color: #ddd;
+        }
+
+        /* === FLOAT PRICE CARD === */
+        .price-float {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px 50px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: inline-flex;
+            gap: 40px;
+            align-items: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+
+        .price-now {
+            color: var(--secondary);
+            font-size: 3rem;
+            font-weight: 900;
+        }
+
+        .price-old {
+            color: #888;
+            font-size: 1.5rem;
+            text-decoration: line-through;
+        }
+
+        .price-label {
+            display: block;
+            font-size: 0.9rem;
+            color: #aaa;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+
+        /* === MODERN BUTTON === */
+        .btn-modern {
+            padding: 20px 60px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #fff;
+            background: var(--primary);
+            border: none;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 0 20px rgba(255, 64, 20, 0.4);
+            letter-spacing: 1px;
+        }
+
+        .btn-modern:hover {
+            transform: scale(1.05);
+            background: #ff5722;
+            box-shadow: 0 0 40px rgba(255, 64, 20, 0.6);
+        }
+
+        /* === FEATURES GRID (NANOBANANO STYLE) === */
+        .features {
+            background: #111;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            background: #1a1a1a;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .feature-text {
+            color: #aaa;
+            line-height: 1.6;
+        }
+
+        /* === SPLIT SECTION === */
+        .split-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #000;
+            padding: 0;
+        }
+
+        .split-img {
+            flex: 1;
+            height: 100vh;
+            object-fit: cover;
+            min-width: 50%;
+        }
+
+        .split-content {
+            flex: 1;
+            padding: 80px;
+            background: #0d0d0d;
+        }
+
+        .split-content h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: var(--secondary);
+        }
+
+        .split-content p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #ccc;
+            line-height: 1.8;
+        }
+
+        /* === REVIEWS === */
+        .reviews {
+            background: #151515;
+            text-align: center;
+        }
+
+        .review-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .review-card {
+            background: #222;
+            padding: 40px;
+            border-radius: 20px;
+            width: 400px;
+            text-align: left;
+            position: relative;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--secondary);
+        }
+
+        .user-name {
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .stars {
+            color: #ffd700;
+        }
+
+        .review-text {
+            color: #bbb;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        /* === FORM SECTION === */
+        .order-section {
+            background: url('images/modern_hero.png') center/cover no-repeat;
+            padding: 100px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .form-glass {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(20px);
+            padding: 60px;
+            border-radius: 30px;
+            width: 100%;
+            max-width: 500px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+
+        .form-title {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .form-subtitle {
+            color: #aaa;
+            margin-bottom: 40px;
+        }
+
+        input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid #444;
+            padding: 20px;
+            border-radius: 10px;
+            color: #fff;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            color: #555;
+            background: #000;
+            border-top: 1px solid #222;
+        }
+
+        @media (max-width: 900px) {
+            .split-section {
+                flex-direction: column;
+            }
+
+            .split-img {
+                height: 400px;
+                width: 100%;
+            }
+
+            .price-float {
+                flex-direction: column;
+                gap: 10px;
+                padding: 20px;
+            }
+
+            .main-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SCREEN -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="main-title">ПРОТОЧНЫЙ ВОДОНАГРЕВАТЕЛЬ</h1>
+            <p class="sub-title">ДЛЯ ВАННЫ И КУХНИ</p>
+
+            <div class="price-float">
+                <div>
+                    <span class="price-label">Обычная цена</span>
+                    <span class="price-old">6580р</span>
+                </div>
+                <!-- Vertical Divider -->
+                <div style="width: 1px; height: 50px; background: #444;"></div>
+                <div>
+                    <span class="price-label">Цена сегодня</span>
+                    <span class="price-now">3290р</span>
+                </div>
+            </div>
+
+            <br>
+            <div
+                style="color: #ff4014; font-weight: 700; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 2px;">
+                ⚡ Акция! Осталось всего 17 шт.
+            </div>
+
+            <a href="#order" class="btn-modern">ЗАКАЗАТЬ СО СКИДКОЙ</a>
+        </div>
+    </header>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3 class="feature-title">Нагрев за 3 секунды</h3>
+            <p class="feature-text">Мгновенный нагрев воды. Забудьте об ожидании, горячая вода поступает сразу после
+                включения.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🔥</div>
+            <h3 class="feature-title">Мощность 5.5 кВт</h3>
+            <p class="feature-text">Высокая мощность позволяет комфортно принимать душ и использовать устройство на
+                кухне.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">💎</div>
+            <h3 class="feature-title">Защита IPX4</h3>
+            <p class="feature-text">Полная защита от брызг и влаги. Безопасное использование в ванной комнате.</p>
+        </div>
+    </section>
+
+    <!-- DETAIL SPLIT 1 -->
+    <div class="split-section">
+        <img src="images/modern_features.png" alt="Features" class="split-img">
+        <div class="split-content">
+            <h2>Удобство в деталях</h2>
+            <p>
+                Максимум практичности! Вы получаете одновременно смеситель, нагреватель и душевой набор.
+                Идеально подходит для дачи, городской квартиры во время отключения воды или гаража.
+            </p>
+            <p>
+                Встроенный LED-дисплей показывает точную температуру воды, позволяя вам контролировать комфорт.
+            </p>
+            <a href="#order" class="btn-modern" style="background: var(--secondary);">Купить сейчас</a>
+        </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <section class="reviews">
+        <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Отзывы покупателей</h2>
+        <p style="color: #666;">97% клиентов рекомендуют этот товар</p>
+
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="images/avatar1.png" alt="User" class="avatar">
+                    <div>
+                        <div class="user-name">Олейник Ирина</div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="review-text">
+                    "Купили на дачу, очень довольны. Раньше приходилось греть кастрюли, теперь душ за 3 секунды.
+                    Установка заняла минут 10, муж справился сам."
+                </p>
+            </div>
+
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="images/avatar2.png" alt="User" class="avatar">
+                    <div>
+                        <div class="user-name">Захарова Оксана</div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="review-text">
+                    "Классный кран, выглядит стильно, дисплей показывает температуру точно. Для хрущевки на период
+                    отключения горячей воды — спасение."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER FORM -->
+    <section id="order" class="order-section">
+        <div class="form-glass">
+            <h2 class="form-title">ОФОРМИТЬ ЗАКАЗ</h2>
+            <p class="form-subtitle">Заполните форму, и мы перезвоним вам в течение 5 минут</p>
+
+            <form action="" method="POST">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" placeholder="Ваш телефон" required>
+                <button type="submit" class="btn-modern" style="width: 100%;">ПОДТВЕРДИТЬ ЗАКАЗ</button>
+            </form>
+
+            <p style="margin-top: 20px; font-size: 0.8rem; color: #666;">
+                Ваши данные надежно защищены. Оплата при получении.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Nanobanano Design. Все права защищены.</p>
+        <p><a href="#" style="color:#444">Политика конфиденциальности</a></p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Проточный Водонагреватель</title>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Yandex.Metrica -->
+    <script>
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date(); for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) return; }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })
+            (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        ym(102514389, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/102514389" style="position:absolute; left:-9999px;" alt="" /></div>
+    </noscript>
+
+    <style>
+        :root {
+            --primary: #ff4014;
+            --green: #0cb76b;
+            --bg-light: #fff;
+            --text-main: #222;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-main);
+            background: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* HEADER IMAGE */
+        .top-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* BULLETS BLOCK */
+        .bullets-block {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .bullets-list {
+            display: inline-block;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .bullets-list li {
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            list-style: none;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .bullets-list li::before {
+            content: "•";
+            color: var(--primary);
+            font-size: 30px;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+
+        /* BTN */
+        .btn-main {
+            display: inline-block;
+            background: linear-gradient(to right, #f1842d, #e53935);
+            color: #fff;
+            font-size: 24px;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 20px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 10px 20px rgba(229, 57, 53, 0.4);
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-main:hover {
+            transform: scale(1.02);
+        }
+
+        /* DETAILS */
+        .details-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        .sub-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 700;
+            color: #A85D32;
+            margin-bottom: 30px;
+        }
+
+        .feature-list-text p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .feature-list-text b {
+            color: #000;
+        }
+
+        /* ECONOMY */
+        .economy-block {
+            text-align: center;
+            padding: 50px 20px;
+            background: #f9f9f9;
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        /* TEXT BLOCKS */
+        .text-features {
+            padding: 0 0 40px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .text-features p {
+            margin-bottom: 25px;
+        }
+
+        /* REVIEWS GRID */
+        .reviews-section {
+            padding: 60px 0;
+            background: #f4f4f4;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .review-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            display: flex;
+            gap: 20px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .review-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        .review-content {
+            flex: 1;
+        }
+
+        .review-name {
+            font-weight: 800;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .review-date {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 10px;
+        }
+
+        .review-text {
+            font-size: 14px;
+            line-height: 1.4;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            -webkit-box-orient: vertical;
+        }
+
+        /* DELIVERY */
+        .delivery-section {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .delivery-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+
+        .d-step {
+            flex: 1;
+            padding: 0 10px;
+        }
+
+        .d-icon {
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .d-title {
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* FORM / OFFER */
+        .offer-section {
+            padding: 60px 0 100px;
+            text-align: center;
+        }
+
+        .price-box {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+
+        .price-today {
+            font-size: 48px;
+            font-weight: 900;
+            color: var(--primary);
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .form-wrapper {
+            max-width: 500px;
+            margin: 0 auto;
+            border: 4px solid var(--primary);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        .marquee {
+            background: linear-gradient(to right, #ff9966, #ff5e62);
+            padding: 10px;
+            color: #fff;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        /* MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-body {
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 800px;
+            width: 90%;
+            display: flex;
+            gap: 30px;
+            position: relative;
+        }
+
+        .modal-img {
+            max-width: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 800px) {
+
+            .reviews-grid,
+            .delivery-steps {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .modal-body {
+                flex-direction: column;
+            }
+
+            .modal-img {
+                width: 100%;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. IMAGE 1 (FULL WIDTH TOP) -->
+    <img src="img/1.png" alt="Header" class="top-image">
+
+    <!-- 2. BULLETS -->
+    <div class="container bullets-block">
+        <ul class="bullets-list">
+            <li>Нагревает воду за 3 секунды</li>
+            <li>Мощность до 5.5 кВт — достаточно даже для душа</li>
+            <li>Индикация температуры удобно контролировать</li>
+        </ul>
+        <br>
+        <a href="#order" class="btn-main">заказать со скидкой</a>
+    </div>
+
+    <!-- 3. DETAILS -->
+    <section class="container details-section">
+        <h2 class="section-title">Удобство в деталях</h2>
+
+        <!-- IMG 2 HERE -->
+        <img src="img/2.png" alt="Детали" style="width: 100%; border-radius: 20px; margin-bottom: 40px;">
+
+        <div class="sub-title">3 функции в одном устройстве:<br>максимум практичности!</div>
+
+        <div class="feature-list-text">
+            <p><b>Проточный нагреватель:</b> мгновенно греет воду, без накопительного бака</p>
+            <p><b>Кран:</b> можно подключать к кранам для моментального нагрева воды</p>
+            <p><b>Душевая насадка:</b> подключив к нагревателю, можно принимать теплый душ на даче или в загородном доме
+            </p>
+        </div>
+
+        <div class="economy-block">
+            <div class="sub-title" style="margin-bottom: 15px;">Экономия до 50%</div>
+            <p>Экономичный расход электроэнергии обеспечивается за счет нагрева только во время использования воды, без
+                затрат на поддержание температуры.</p>
+        </div>
+
+        <div class="text-features">
+            <p><b>Мгновенный нагрев воды:</b> Вода нагревается моментально — уже через несколько секунд после включения
+                поступает тёплая вода, без необходимости ждать.</p>
+            <p><b>Экономия пространства и ресурсов:</b> Компактный размер идеально подходит для небольших помещений, при
+                этом устройство экономит воду и электроэнергию.</p>
+            <p><b>Безопасность и надежность:</b> Изготовлен из качественных материалов, оснащён LED-дисплеем и
+                индикатором работы, что обеспечивает комфортное и безопасное использование.</p>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="#order" class="btn-main">Заказать со скидкой</a>
+        </div>
+    </section>
+
+    <!-- 4. REVIEWS -->
+    <div class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">Отзывы покупателей</h2>
+            <p style="text-align: center; margin-bottom: 40px;">97% покупателей полностью довольны качеством товара за
+                15 лет нашей успешной работы.</p>
+
+            <div class="reviews-grid">
+                <!-- Rev 1 -->
+                <div class="review-card"
+                    onclick="openModal('rev1', 'Олейник Ирина', '06.01.2026', 'Отличная вещь для дачи! С установкой справилась сама, ничего сложного. Вода нагревается моментально, душем пользоваться удобно. Даже не ожидала, что за такую цену получу такой комфорт. Очень довольна покупкой!')">
+                    <img src="img/отзывы/rev1.png" class="review-img">
+                    <div class="review-content">
+                        <div class="review-name">Олейник Ирина</div>
+                        <div class="review-date">Опубликовано 06.01.2026</div>
+                        <div class="review-text">Отличная вещь для дачи! С установкой справилась сама, ничего
+                            сложного...</div>
+                    </div>
+                </div>
+                <!-- Rev 2 -->
+                <div class="review-card"
+                    onclick="openModal('rev2', 'Захарова Оксана', '08.01.2026', 'Устанавливала сама — всё получилось без проблем. Очень порадовало качество сборки: ничего не люфтит, работает тихо. Теперь на кухне всегда есть горячая вода — мою посуду с комфортом. Спасибо за такой полезный товар!')">
+                    <img src="img/отзывы/rev2.png" class="review-img">
+                    <div class="review-content">
+                        <div class="review-name">Захарова Оксана</div>
+                        <div class="review-date">Опубликовано 08.01.2026</div>
+                        <div class="review-text">Устанавливала сама — всё получилось без проблем. Очень порадовало...
+                        </div>
+                    </div>
+                </div>
+                <!-- Rev 3 -->
+                <div class="review-card"
+                    onclick="openModal('rev3', 'Дмитрук Елена', '10.01.2026', 'Брала для душа в частный дом. Удобно, что можно выбирать режим нагрева. Волосы моет хорошо, даже при сильной струе вода остаётся горячей. Не перегревается, не шумит. Лучшее, что можно купить за такую цену!')">
+                    <img src="img/отзывы/rev3.png" class="review-img">
+                    <div class="review-content">
+                        <div class="review-name">Дмитрук Елена</div>
+                        <div class="review-date">Опубликовано 10.01.2026</div>
+                        <div class="review-text">Брала для душа в частный дом. Удобно, что можно выбирать режим
+                            нагрева...</div>
+                    </div>
+                </div>
+                <!-- Rev 4 (Placeholder from list, needed to fill 2x2) -->
+                <div class="review-card"
+                    onclick="openModal('rev4', 'Семенюк Мария', 'Сегодня', 'Спасибо, доставили быстро. Все работает.')">
+                    <img src="img/отзывы/rev4.png" class="review-img">
+                    <div class="review-content">
+                        <div class="review-name">Семенюк Мария</div>
+                        <div class="review-date">Сегодня</div>
+                        <div class="review-text">Спасибо, доставили быстро. Все работает.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#order" class="btn-main">Заказать со скидкой</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. DELIVERY -->
+    <section class="container delivery-section">
+        <h2 class="section-title">Доставка и оплата</h2>
+
+        <div class="delivery-steps">
+            <div class="d-step">
+                <img src="images/1.png" class="d-icon">
+                <span class="d-title">Заявка</span>
+                <p>Оставляете заявку на нашем сайте</p>
+            </div>
+            <div class="d-step">
+                <img src="images/2.png" class="d-icon">
+                <span class="d-title">Звонок</span>
+                <p>Наш менеджер уточняет детали заказа</p>
+            </div>
+            <div class="d-step">
+                <img src="images/3.png" class="d-icon">
+                <span class="d-title">Отправка</span>
+                <p>Отправляем товар в день заказа</p>
+            </div>
+            <div class="d-step">
+                <img src="images/4.png" class="d-icon">
+                <span class="d-title">Получение</span>
+                <p>Оплачиваете при получении</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. OFFER & FORM -->
+    <section class="container offer-section" id="order">
+        <div class="price-box">
+            <div>Цена сегодня: <div class="price-today">3290р</div>
+            </div>
+            <div style="margin-top: 10px;">Обычная цена: <div class="price-old">6580р</div>
+            </div>
+        </div>
+
+        <h2 style="color: var(--primary);">Оставьте заявку сейчас <br><span style="color:#000; font-size: 24px;">и
+                получите скидку 50%</span></h2>
+
+        <div class="form-wrapper">
+            <div class="marquee">
+                Акция! Цена действует до 11.01.2026 • Осталось всего 17 шт. &nbsp;&nbsp;&nbsp; Акция! Цена действует до
+                11.01.2026 • Осталось всего 17 шт.
+            </div>
+
+            <form>
+                <input type="text" class="form-input" placeholder="Как вас зовут?" required>
+                <input type="tel" class="form-input" placeholder="Ваш телефон" required>
+                <button type="submit" class="btn-main" style="width: 100%;">сделать заказ</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="text-align: center; padding: 20px; background: #eee; color: #777;">
+        <p>copyright</p>
+        <p>
+            <a href="politics.html" style="color: #777;">Политика конфиденциальности</a> |
+            <a href="agreement.html" style="color: #777;">Пользовательское соглашение</a>
+        </p>
+    </footer>
+
+    <!-- MODAL -->
+    <div id="modalReview" class="modal" onclick="closeModal()">
+        <div class="modal-body" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="mImg" src="" class="modal-img">
+            <div>
+                <h3 id="mName" style="font-size: 24px; margin-top: 0;"></h3>
+                <div id="mDate" style="color: #888; margin-bottom: 20px;"></div>
+                <p id="mText" style="line-height: 1.6; font-size: 18px;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(img, name, date, text) {
+            document.getElementById('mImg').src = 'img/отзывы/' + img + '.png';
+            document.getElementById('mName').textContent = name;
+            document.getElementById('mDate').textContent = date;
+            document.getElementById('mText').textContent = text;
+            document.getElementById('modalReview').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('modalReview').style.display = 'none';
+        }
+    </script>
+
+</body>
+
+</html>
